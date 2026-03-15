@@ -202,5 +202,7 @@ This project successfully shows that prompt engineering alone can achieve strong
 ---
 
 ## Author
-Saad EL MABROUK
+
+**Saad EL MABROUK**
+
 Prepared for an LLM prompting and sentiment analysis experiment using IMDb reviews, OpenAI, and Ollama.
